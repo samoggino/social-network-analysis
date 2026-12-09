@@ -355,7 +355,7 @@ social-network-analysis/
         └── rq5/
 ```
 
-Each `RQ` directory contains its source and results. RQ1 and RQ2 contain voting matrices. RQ3 reads its matrices and labels from RQ2. RQ4 and RQ5 read the RQ1 matrices, and RQ5 reads the RQ2 country attributes. The `docs/Teoria` directory collects the course theory notes. `scripts/` builds the vote networks for Gephi (see *Grafi e Gephi* below); its output in `output/` is regenerated and not versioned, except the Gephi project.
+Each `RQ` directory contains its source and results. RQ1 and RQ2 contain voting matrices. RQ3 reads its matrices and labels from RQ2. RQ4 and RQ5 read the RQ1 matrices, and RQ5 reads the RQ2 country attributes. `scripts/` builds the vote networks for Gephi (see *Grafi e Gephi* below); its output in `output/` is regenerated and not versioned, except the Gephi project.
 
 ---
 
